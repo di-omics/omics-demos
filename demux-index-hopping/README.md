@@ -32,7 +32,9 @@ Undetermined:          1502
 Estimated hopping rate:   2.00%
 ```
 
-Hopping rate recovered close to the injected value (~2%).
+Hopping rate recovered close to the injected value (~2%). Undetermined counts every
+read whose index pair is not a sample's own pair, so it includes the 992 hopped reads
+that are also counted under Classified.
 
 ![Demux QC](assets/demux_qc.png)
 

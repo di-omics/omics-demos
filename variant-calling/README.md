@@ -1,7 +1,7 @@
 # variant-calling
 
 Call SNVs from synthetic short reads and see how sensitivity drops at low allele
-fractions. High precision; recall drops at low allele fractions -- the honest outcome.
+fractions. The low calling threshold also admits false positives.
 
 All data is synthetic -- no real sequencing data.
 
@@ -15,7 +15,7 @@ make variant
 
 ## What it does
 
-- Generates a ~10,000 bp reference and plants ~30 SNVs with allele fractions from 0.05 to 1.0.
+- Generates a ~10,000 bp reference and plants ~30 SNVs with allele fractions from 0.01 to 1.0.
 - Tiles ~200x coverage of 150 bp reads, flipping variant bases at the true AF rate.
 - Piles up reads, computes per-position allele frequencies, and calls variants above a threshold.
 - Scores calls against truth: reports **precision**, **recall**, and per-AF-bin **sensitivity**.
@@ -24,7 +24,7 @@ make variant
 
 ```
 True variants:   30
-Called variants:  38
+Called variants: 38
 TP / FP / FN:    28 / 10 / 2
 Precision:       0.737
 Recall:          0.933

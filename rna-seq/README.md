@@ -30,7 +30,7 @@ make rna
 
 ```
 === RNA-seq differential expression (synthetic) ===
-2000 genes x 10 samples  |  1970 genes pass expression filter
+2000 genes x 10 samples  |  1999 genes pass expression filter
 PCA: PC1 42.5% var, PC2 9.9% var
 called DE: 78 genes at FDR<0.05, |log2FC|>=1.0
 vs 120 planted truth -> recall 57.5%, precision 88.5%, sign agreement 100.0%

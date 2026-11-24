@@ -2,7 +2,7 @@
 """Synthesize a reference genome, plant SNVs, and generate piled-up reads.
 
 Creates a small reference (~10 kbp), plants ~30 SNVs at known positions with
-varying allele fractions (0.05-1.0), then tiles ~200x coverage of 150 bp reads.
+varying allele fractions (0.01-1.0), then tiles ~200x coverage of 150 bp reads.
 Each read flips variant bases with probability = true AF and adds a low
 sequencing-error background at non-variant positions.
 

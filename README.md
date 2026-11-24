@@ -107,7 +107,7 @@ peak calling.
 
 ![Chromatin browser](chromatin-browser/assets/preview.png)
 
-[Open the chromatin-browser demo](chromatin-browser/)
+[Open the chromatin-browser demo](chromatin-browser/) or the [live page](https://di-omics.github.io/omics-demos/chromatin-browser/)
 
 ## License
 

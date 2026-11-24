@@ -27,12 +27,12 @@ make cnv
 
 ```
 Total bins:       1000
-Median coverage:  100.0
+Median coverage:  107.0
 Segments called:  3
 
-  chr2:50-80  gain (ratio 1.5) -> RECOVERED
+  chr2:50-80 gain (ratio 1.5) -> RECOVERED
   chr3:100-120 loss (ratio 0.5) -> RECOVERED
-  chr5:30-50  gain (ratio 2.0) -> RECOVERED
+  chr5:30-50 gain (ratio 2.0) -> RECOVERED
 ```
 
 Planted CNVs recovered; note resolution limits at small events.
