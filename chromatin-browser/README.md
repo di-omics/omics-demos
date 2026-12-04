@@ -1,6 +1,6 @@
 # chromatin-browser
 
-A tiny, self-contained genome browser for two chromatin marks over one locus:
+A tiny, self-contained genome browser for 2 chromatin marks over 1 locus:
 H3K27me3 (Polycomb-repressed, broad domains) and Pol II S5p (initiating polymerase,
 sharp promoter peaks). Move across the tracks to read signal; called peaks are marked
 under the ruler.

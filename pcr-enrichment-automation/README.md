@@ -16,12 +16,12 @@ make pcr-enrichment
 
 ## Workflow
 
-1. Distribute a PCR-enrichment master mix to one sample column.
-2. Perform SPRI binding, magnetic separation, two ethanol washes, and elution.
+1. Distribute a PCR-enrichment master mix to 1 sample column.
+2. Perform SPRI binding, magnetic separation, 2 ethanol washes, and elution.
 3. Add an indexing-PCR master mix to the cleaned product.
 
 A single transfer plan drives both execution and worklist export, preventing the
-two representations from drifting. Fresh tips are used for every transfer.
+2 representations from drifting. Fresh tips are used for every transfer.
 
 ```text
 === liquid handler PCR enrichment (synthetic simulation) ===
@@ -33,7 +33,7 @@ mode: DRY / simulated | column 1 | 8 channels | 3 phases
 ## Files
 
 ```text
-generate_data.py   synthetic eight-sample sheet with generic dual indexes
+generate_data.py   synthetic 8-sample sheet with generic dual indexes
 run_protocol.py    transfer plan, simulated execution, and worklist export
 plots.py           deck map and transfer-volume chart
 ```

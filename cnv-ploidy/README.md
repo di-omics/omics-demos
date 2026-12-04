@@ -17,7 +17,7 @@ make cnv
 ## What it does
 
 - Generates ~1,000 genomic bins across 5 chromosomes with ~100x Poisson coverage.
-- Plants three CNV events: a 1.5x gain, a 0.5x loss, and a 2.0x gain.
+- Plants 3 CNV events: a 1.5x gain, a 0.5x loss, and a 2.0x gain.
 - Adds mild GC bias (~10% sinusoidal modulation).
 - Normalizes by median coverage, corrects GC bias, computes log2 ratio.
 - Smooths with a rolling median and calls gains/losses by threshold.

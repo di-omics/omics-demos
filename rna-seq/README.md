@@ -15,7 +15,7 @@ make rna
 
 ## What it does
 
-1. **Simulate** - 2,000 genes across two conditions (5 replicates each). Gene
+1. **Simulate** - 2,000 genes across 2 conditions (5 replicates each). Gene
    baselines are log-normal; a planted set of 120 genes gets a real log2 fold-change
    in the treated arm. Counts are negative-binomial with per-sample library-size
    variation, so normalization matters.

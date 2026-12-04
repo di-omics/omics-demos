@@ -13,7 +13,7 @@ make scrna-cell-calling
 
 ## What it does
 
-- Simulates probe-level UMI counts for four multiplexed samples.
+- Simulates probe-level UMI counts for 4 multiplexed samples.
 - Adds ambient background and empty barcodes.
 - Calls cells from the barcode-rank knee.
 - Scores calls against planted truth.

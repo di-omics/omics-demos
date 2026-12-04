@@ -59,7 +59,7 @@ multiplexed, probe-based scRNA-seq count matrix.
 ### Bulk RNA-seq
 
 CPM normalization, PCA, Welch's t-test, and false-discovery-rate correction on a
-two-condition count matrix.
+2-condition count matrix.
 
 ![Bulk RNA-seq QC](rna-seq/assets/rnaseq_qc.png)
 
