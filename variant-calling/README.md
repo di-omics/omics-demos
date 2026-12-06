@@ -3,7 +3,7 @@
 Call SNVs from synthetic short reads and see how sensitivity drops at low allele
 fractions. The low calling threshold also admits false positives.
 
-All data is synthetic -- no real sequencing data.
+All data is synthetic: no real sequencing data.
 
 ## Run
 

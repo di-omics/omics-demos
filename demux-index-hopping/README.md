@@ -4,7 +4,7 @@ Quantify index hopping on a patterned flow cell, in one runnable example.
 Simulates dual-indexed reads for 8 samples, injects a controlled hopping rate,
 then recovers the hopping percentage from the i7 x i5 count matrix.
 
-All data is synthetic -- no real sequencing data.
+All data is synthetic: no real sequencing data.
 
 ## Run
 

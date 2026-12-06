@@ -4,7 +4,7 @@ Copy-number variation detection from binned whole-genome coverage, in one
 runnable example. Normalizes coverage, corrects for GC bias, and calls gains
 and losses with a simple segmentation approach.
 
-All data is synthetic -- no real sequencing data.
+All data is synthetic: no real sequencing data.
 
 ## Run
 
