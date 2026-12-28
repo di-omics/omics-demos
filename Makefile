@@ -1,6 +1,6 @@
 PY ?= python3
 
-.PHONY: all methylation scrna-umi scrna-cell-calling rna pcr-enrichment chromatin demux cnv variant clean
+.PHONY: all methylation scrna-umi scrna-cell-calling rna pcr-enrichment chromatin demux cnv variant test clean
 
 all: methylation scrna-umi scrna-cell-calling rna pcr-enrichment chromatin demux cnv variant
 
@@ -31,6 +31,9 @@ variant:
 chromatin:
 	cd chromatin-browser && $(PY) make_preview.py
 	@echo ">> open chromatin-browser/index.html in a browser for the interactive version"
+
+test:   # needs pytest, after make all
+	$(PY) -m pytest -q tests
 
 clean:
 	rm -rf */data */__pycache__

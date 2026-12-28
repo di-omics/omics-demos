@@ -1,8 +1,13 @@
 # omics-demos
 
+[![ci](https://github.com/di-omics/omics-demos/actions/workflows/ci.yml/badge.svg)](https://github.com/di-omics/omics-demos/actions/workflows/ci.yml)
+
 Self-contained demonstrations of sequencing analysis and lab automation. Each
 demo generates synthetic data, plants known ground truth, runs one method, and
 scores the result.
+
+Every push reruns all 9 demos and [tests](tests/test_planted_truth.py) 8 of them: 7 against their
+planted truth, and the PCR-enrichment run against its worklist.
 
 The repository contains no proprietary data or code.
 
@@ -22,6 +27,9 @@ make variant
 make cnv
 make pcr-enrichment
 make chromatin
+
+# Check the results against the planted truth (needs pytest)
+make test
 ```
 
 Python 3.10 or newer is recommended. PyLabRobot is used only by the
