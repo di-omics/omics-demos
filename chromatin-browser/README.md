@@ -31,7 +31,8 @@ make chromatin
 - Renders interactive SVG tracks with a **crosshair scrub** (live per-track readout) and
   per-track toggles. Keyboard-accessible; respects reduced motion.
 
-Swap the in-browser generator for a real `bedGraph` to view your own tracks.
+There is no file loader. To view real tracks, replace the generator in `index.html`
+with your own bedGraph parser.
 
 ## How it works
 

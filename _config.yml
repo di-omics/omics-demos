@@ -1,0 +1,8 @@
+title: omics-demos
+tagline: 9 synthetic demos of sequencing analysis and lab automation
+description: 9 synthetic demos of sequencing analysis and lab automation. 7 are tested against planted truth. No wet-lab claims.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /chromatin-browser/assets/preview.png
